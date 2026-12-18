@@ -26,8 +26,7 @@ ssh -L 3001:127.0.0.1:3001 admin@<IP_СЕРВЕРА>
 ## Volumes
 
 - `data/` — файлы сервера;
-- `workshop-mods/` — моды из Workshop;
-- `panelbridge/` — `PanelBridge.lua` для веб-панели.
+- `workshop-mods/` — моды из Workshop.
 
 Путь к файлам сервера задаётся через `PROJECT_ZOMBOID_DATA` в `.env`.
 

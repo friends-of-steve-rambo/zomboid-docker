@@ -2,7 +2,6 @@
 data/
 data-friends/
 workshop-mods/
-panelbridge/
 __pycache__/
 backups/
 *.log
